@@ -1,0 +1,38 @@
+export const jogos = [
+  {
+    id: 1,
+    data: "11/06/2026",
+    horario: "16:00",
+    fase: "Fase de Grupos",
+    grupo: "A",
+    timeA: "México",
+    timeB: "Africa do Sul",
+  },
+  {
+    id: 2,
+    data: "11/06/2026",
+    horario: "23:00",
+    fase: "Fase de Grupos",
+    grupo: "A",
+    timeA: "República da Coreia",
+    timeB: "República Tcheca",
+  },
+  {
+    id: 3,
+    data: "12/06/2026",
+    horario: "16:00",
+    fase: "Fase de Grupos",
+    grupo: "B",
+    timeA: "Estados Unidos",
+    timeB: "A definir",
+  },
+  {
+    id: 4,
+    data: "12/06/2026",
+    horario: "21:00",
+    fase: "Fase de Grupos",
+    grupo: "C",
+    timeA: "Brasil",
+    timeB: "A definir",
+  },
+];
